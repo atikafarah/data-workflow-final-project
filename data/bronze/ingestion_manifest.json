@@ -1,0 +1,42 @@
+{
+    "ingestion_time": "2026-12-12T14:24:09.341602+00:00",
+    "total_datasets": 4,
+    "datasets": [
+        {
+            "source_file": "olist_orders_dataset.csv",
+            "output_file": "olist_orders_dataset.parquet",
+            "row_count": 99441,
+            "column_count": 8,
+            "source_size_bytes": 17654914,
+            "source_sha256": "8df58ef3d2d7e9944010f7beecd9b75367f5588ec6e3c91cec19ae3345ef9ecf",
+            "ingested_at": "2026-12-12T14:24:06.251030+00:00"
+        },
+        {
+            "source_file": "olist_order_items_dataset.csv",
+            "output_file": "olist_order_items_dataset.parquet",
+            "row_count": 112650,
+            "column_count": 7,
+            "source_size_bytes": 15438671,
+            "source_sha256": "0bc4d068c4fe38cbb01bd90e8746e3c613fe7b4baef75fab7b0e329701c3e279",
+            "ingested_at": "2026-12-12T14:24:08.188113+00:00"
+        },
+        {
+            "source_file": "olist_customers_dataset.csv",
+            "output_file": "olist_customers_dataset.parquet",
+            "row_count": 99441,
+            "column_count": 5,
+            "source_size_bytes": 9033957,
+            "source_sha256": "983a422239e1712ded753b3bf9ecf47dc73f144d306029dcfa99e70a226883d2",
+            "ingested_at": "2026-12-12T14:24:08.974638+00:00"
+        },
+        {
+            "source_file": "olist_products_dataset.csv",
+            "output_file": "olist_products_dataset.parquet",
+            "row_count": 32951,
+            "column_count": 9,
+            "source_size_bytes": 2379446,
+            "source_sha256": "3e6569628a17fbc75fd206ee357b59e20364b9afa90f5b6cd5b4d624c58aa9cc",
+            "ingested_at": "2026-12-12T14:24:09.341057+00:00"
+        }
+    ]
+}
