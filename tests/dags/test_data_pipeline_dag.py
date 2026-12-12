@@ -14,7 +14,7 @@ def get_dag():
         f"Error saat memuat DAG: {dagbag.import_errors}"
     )
 
-    return dagbag.get_dag("olist_data_pipeline")
+    return dagbag.dags.get("olist_data_pipeline")
 
 
 def test_dag_loaded():
