@@ -1,10 +1,10 @@
 
+import logging
 import sys
+from datetime import UTC, datetime
 from pathlib import Path
-from datetime import datetime, timezone
 
 from airflow.sdk import dag, task
-import logging
 
 logger = logging.getLogger(__name__)
 
@@ -25,7 +25,7 @@ def notify_failure(context):
 @dag(
     dag_id="olist_data_pipeline",
     description="Pipeline pengolahan data Olist menggunakan DuckDB",
-    start_date=datetime(2026, 12, 12, tzinfo=timezone.utc),
+    start_date=datetime(2026, 12, 12, tzinfo=UTC),
     schedule="0 2 * * *",
     catchup=False,
     tags=["olist", "data-processing"],

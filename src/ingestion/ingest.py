@@ -2,11 +2,10 @@
 import hashlib
 import json
 import logging
+from datetime import UTC, datetime
 from pathlib import Path
-from datetime import datetime, timezone
 
 import pandas as pd
-
 
 # Lokasi direktori project
 PROJECT_DIR = Path(__file__).resolve().parents[2]
@@ -77,7 +76,7 @@ def ingest_dataset(filename):
         "column_count": len(df.columns),
         "source_size_bytes": source_path.stat().st_size,
         "source_sha256": checksum,
-        "ingested_at": datetime.now(timezone.utc).isoformat(),
+        "ingested_at": datetime.now(UTC).isoformat(),
     }
 
     logger.info(
@@ -101,7 +100,7 @@ def run_ingestion():
         results.append(result)
 
     manifest = {
-        "ingestion_time": datetime.now(timezone.utc).isoformat(),
+        "ingestion_time": datetime.now(UTC).isoformat(),
         "total_datasets": len(results),
         "datasets": results,
     }

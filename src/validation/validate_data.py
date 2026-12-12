@@ -1,7 +1,8 @@
 
+from pathlib import Path
+
 import duckdb
 import pandas as pd
-from pathlib import Path
 
 PROJECT_DIR = Path(__file__).resolve().parents[2]
 DB_PATH = PROJECT_DIR / "data" / "warehouse" / "olist.duckdb"

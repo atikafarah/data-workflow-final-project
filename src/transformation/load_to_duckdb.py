@@ -1,6 +1,7 @@
 
-import duckdb
 from pathlib import Path
+
+import duckdb
 
 PROJECT_DIR = Path(__file__).resolve().parents[2]
 BRONZE_DIR = PROJECT_DIR / "data" / "bronze"
